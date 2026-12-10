@@ -24,7 +24,7 @@ use_repo(
 oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
 oci.pull(
     name = "distroless_base_amd64",
-    digest = "sha256:77830878d4995f05fdcdb8ef5a78021d35d90d173e50d6a607f2751cb902781d",
+    digest = "sha256:b3ad66008b92865440cee1e6b792346619808497651ae660567e41b99a59514e",
     image = "gcr.io/distroless/base:nonroot-amd64",
 )
 oci.pull(
